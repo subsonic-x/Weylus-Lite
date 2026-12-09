@@ -125,7 +125,7 @@ async fn serve(
             let config = IndexTemplateContext {
                 access_code: context.web_config.access_code.clone(),
                 uinput_enabled: cfg!(target_os = "linux"),
-                capture_cursor_enabled: cfg!(not(target_os = "windows")),
+                capture_cursor_enabled: true,
                 log_level: crate::log::get_log_level().to_string(),
                 enable_custom_input_areas: context.web_config.enable_custom_input_areas,
             };
